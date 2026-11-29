@@ -4,8 +4,8 @@
   "description": "Bugungi  tasodifiy vazifangizni toping!",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#764ba2",
-  "theme_color": "#764ba2",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
   "icons": [
     {
       "src": "icons/icon-192.jpg",
